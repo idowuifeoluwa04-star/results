@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --Lightred: hsl(0, 100%, 67%);
+  --Orangeyyellow: hsl(39, 100%, 56%);
+  --Greenteal: hsl(166, 100%, 37%);
+  --Cobaltblue: hsl(234, 85%, 45%);
+
+  --Lightslateblue--background: hsl(252, 100%, 67%);
+  --Lightroyalblue--background: hsl(241, 81%, 54%);
+
+  --Violetbluecircle: hsla(256, 72%, 46%, 1);
+  --Persianbluecircle: hsla(241, 72%, 46%, 0);
+
+  --White: hsl(0, 0%, 100%);
+  --Paleblue: hsl(221, 100%, 96%);
+  --Lightlavender: hsl(241, 100%, 89%);
+  --Darkgray-blue: hsl(224, 30%, 27%);
+}
+
+* {
+  margin: 0;
+  pad: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Hanken Grotesk", sans-serif;
+  min-height: 100vh;
+  background-color: var(--Lightlavender);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  margin:0;
+}
+
+
+.card {
+  display: flex;
+  width: 750px;
+  max-width: 100%;
+  background-color: var(--White);
+  border-radius: 20px;
+}
+
+
+.left {
+  width: 50%;
+  background: linear-gradient(
+    to bottom,
+    var(--Lightslateblue--background),
+    var(--Lightroyalblue--background)
+  );
+  text-align: center;
+  padding: 50px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px;
+  background-color: var(--White);
+  border-radius: 20px;
+  font-weight: 700;
+}
+p {
+  font-size: 18px;
+}
+
+.text {
+  color: var(--Lightlavender);
+}
+h1 {
+  font-size: 50px;
+  color: var(--White);
+}
+
+.great,
+h2 {
+  color: var(--White);
+}
+
+.great {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    to top,
+    var(--Persianbluecircle),
+    var(--Violetbluecircle)
+  );
+}
+
+.right h2 {
+  color: var(--Darkgray-blue);
+}
+
+.right p {
+  color: var(--Darkgray-blue);
+}
+
+span {
+  color: var(--Lightlavender);
+}
+
+.react {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(243, 225, 225);
+  padding: 10px;
+  border-radius: 10px;
+}
+.red {
+  display: flex;
+  gap: 10px;
+}
+
+.red p {
+  color: var(--Lightred);
+}
+
+.Memory {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(245, 245, 235);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.yellow {
+  display: flex;
+  gap: 10px;
+}
+
+.yellow p {
+  color: var(--Orangeyyellow);
+}
+
+.Verbal {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(223, 238, 223);
+  padding: 10px;
+  border-radius: 10px;
+}
+.green p {
+  color: var(--Greenteal);
+}
+
+.green {
+  display: flex;
+  gap: 10px;
+}
+
+.Visual {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--Paleblue);
+  padding: 10px;
+  border-radius: 10px;
+}
+.blue p {
+  color: var(--Cobaltblue);
+}
+.blue {
+  display: flex;
+  gap: 10px;
+}
+
+.Summary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+button {
+  background-color: var(--Darkgray-blue);
+  color: var(--White);
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 50px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--White);
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    border-radius: 0;
+    overflow: hidden;
+  }
+
+  .left {
+    width: 100%;
+    padding: 30px 20px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+  }
+
+  .right {
+    width: 100%;
+    padding: 30px 20px;
+    border-radius: 0;
+  }
+
+  .circle {
+    width: 150px;
+    height: 150px;
+  }
+
+  .circle h1 {
+    font-size: 56px;
+  }
+
+  .great h2 {
+    font-size: 28px;
+  }
+
+  .great p {
+    max-width: 280px;
+    margin: auto;
+  }
+
+  button {
+    width: 100%;
+  }
+}
